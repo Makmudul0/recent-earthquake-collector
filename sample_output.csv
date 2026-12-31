@@ -1,0 +1,16 @@
+id,time_utc,magnitude,place,depth_km,latitude,longitude,tsunami,url
+us7000u9hv,2026-12-31 02:17:00,6,"144 km S of Boyolangu, Indonesia",67,-9.4194,111.8264,0,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv
+us7000u9f6,2026-12-30 20:25:18,5.4,"62 km NNE of Hihifo, Tonga",105.919,-15.3972,-173.6792,0,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9f6
+us7000u9ey,2026-12-30 19:56:50,5.1,South Indian Ocean,10,-12.6749,88.2862,0,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ey
+us7000u9d2,2026-12-30 13:08:41,6,"50 km WNW of San Antonio de los Cobres, Argentina",186.875,-23.9806,-66.7402,0,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2
+us7000u9ay,2026-12-30 04:22:47,5.1,"88 km S of Lata, Solomon Islands",10,-11.523,165.6935,0,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ay
+us7000u9an,2026-12-30 03:48:10,5,West Chile Rise,10,-40.9735,-86.1878,0,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9an
+us7000u9ah,2026-12-30 02:14:09,5.1,"13 km SSE of Aomori, Japan",10.321,40.7188,140.8193,0,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ah
+us7000u983,2026-12-29 17:01:53,5,"103 km W of Lata, Solomon Islands",77.242,-10.6589,164.8563,0,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u983
+us7000u97g,2026-12-29 13:17:42,5.3,"48 km E of ‘Ohonua, Tonga",15.225,-21.4256,-174.4985,0,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97g
+us7000u94w,2026-12-29 04:46:17,5,southern Mid-Atlantic Ridge,10,-14.2084,-13.7961,0,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u94w
+us7000u928,2026-12-28 19:48:14,5.3,"86 km SSW of Acajutla, El Salvador",26.168,12.8949,-90.1782,0,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u928
+us7000u91t,2026-12-28 18:45:33,5.1,"61 km WSW of Ternate, Indonesia",64.499,0.5208,126.9013,0,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91t
+us7000u8zz,2026-12-28 11:26:32,5,"29 km W of Fry, Greece",10,35.4687,26.6019,0,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zz
+us7000u8zv,2026-12-28 10:27:14,5,"37 km WNW of Fry, Greece",10,35.572,26.5551,0,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zv
+us7000u8z1,2026-12-28 07:08:44,5.6,"295 km E of Levuka, Fiji",618.708,-17.9939,-177.8961,0,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z1
