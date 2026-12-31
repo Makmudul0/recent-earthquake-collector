@@ -106,6 +106,13 @@ def main():
     parser.add_argument("--output", default="earthquakes.csv", help="csv file name")
     args = parser.parse_args()
 
+    if not 1 <= args.days <= 365:
+        parser.error("--days must be between 1 and 365")
+    if not 1 <= args.limit <= 20000:
+        parser.error("--limit must be between 1 and 20000")
+    if not -2 <= args.min_magnitude <= 10:
+        parser.error("--min-magnitude must be between -2 and 10")
+
     try:
         data = fetch_json(build_url(args.days, args.min_magnitude, args.limit))
     except RuntimeError as error:
